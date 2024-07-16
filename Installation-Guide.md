@@ -8,7 +8,7 @@ To set up the project locally, follow these steps:
 
 1. **Clone the Repository**:
     ```sh
-    git clone https://github.com/yourusername/WatWays.git
+    git clone https://github.com/raihanvaheed/WatWays.git
     cd WatWays
     ```
 
