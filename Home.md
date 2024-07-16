@@ -32,7 +32,7 @@ The production journal is a log of significant commits and updates made to the W
 
 ## Bug Tracking
 
-The bug tracking page lists known issues, bugs encountered during development, and solutions to those bugs. This helps in maintaining a record of challenges faced and how they were resolved, ensuring a smoother development process in the future.
+The bug tracking page documents minor issues that were not significant enough to create a dedicated issue on GitHub but still caused speed bumps during development. It includes a description of each problem and how it was resolved, helping to maintain a record of challenges faced and solutions implemented.
 
 - [Bug Tracking](Bug-Tracking)
 
@@ -44,7 +44,7 @@ Detailed descriptions of the features available in the WatWays application and a
 
 ## Installation Guide
 
-Step-by-step instructions on how to set up and run the WatWays application locally.
+WatWays is currently in production and is not yet available as a downloadable Android application. However, you can clone the repository and try out the app by following the instructions below. In the future, we aim to release WatWays as a fully functional Android application available for download.
 
 - [Installation Guide](Installation-Guide)
 
@@ -56,13 +56,13 @@ Guidelines for contributing to the WatWays project, including how to fork the re
 
 ## License
 
-Information about the project's license.
+WatWays is licensed under the MIT License. For more details, you can read the full text of the [MIT License](https://opensource.org/licenses/MIT).
 
 - [License](License)
 
 ## Contact
 
-Contact information for further questions or support.
+If you have any questions, feedback, or would like to contribute to the WatWays project, feel free to reach out to me.
 
 - [Contact](Contact)
 
