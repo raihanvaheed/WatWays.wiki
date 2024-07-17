@@ -52,3 +52,35 @@ Welcome to the Production Journal for WatWays. This page logs significant commit
 
 ---
 
+### Project Structure
+
+```
+WatWays/
+├── app/
+│   ├── build.gradle.kts
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── AndroidManifest.xml
+│   │   │   ├── java/com/example/watways/
+│   │   │   │   └── MainActivity.kt
+│   │   │   ├── res/
+│   │   │   │   ├── drawable/
+│   │   │   │   │   └── campus_map.png
+│   │   │   │   ├── layout/
+│   │   │   │   └── values/
+│   │   │   └── ui/theme/
+│   │   │       ├── Theme.kt
+│   │   │       └── Color.kt
+│   │   │       └── Typography.kt
+│   │   └── test/
+│   │       └── java/
+│   └── build/
+│       └── outputs/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── gradle/
+    └── wrapper/
+        ├── gradle-wrapper.jar
+        └── gradle-wrapper.properties
+```
+
